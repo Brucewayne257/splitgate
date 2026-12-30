@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "680619637479",
+    "project_id": "splitgate-app",
+    "storage_bucket": "splitgate-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:680619637479:android:d0f8893ad5de01cf4e0042",
+        "android_client_info": {
+          "package_name": "com.example.splitgate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7wSdrcm3tBKLOsANQvXRpmRwyWveUkbo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

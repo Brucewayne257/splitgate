@@ -1,0 +1,39 @@
+name: splitgate
+description: Airport-themed Splitwise app built with Flutter, Cubit/Bloc, and Firebase.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  firebase_core: ^3.8.0
+  firebase_auth: ^5.3.3
+  cloud_firestore: ^5.5.0
+  flutter_bloc: ^8.1.6
+  equatable: ^2.0.5
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.2
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icon/splitgate_logo.png"
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/icon/splitgate_logo.png"
+  web:
+    generate: true
+    image_path: "assets/icon/splitgate_logo.png"
+    background_color: "#FFFFFF"
+    theme_color: "#F8CB46"
+
+flutter:
+  uses-material-design: true
